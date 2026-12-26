@@ -4,9 +4,9 @@ PixelSigma es una aplicación para Windows que permite diseñar escenas, mostrar
 datos del sistema y enviar imágenes o video a pantallas USB compatibles.
 
 El proyecto está desarrollado y probado principalmente para la pantalla
-**Sigma 620** (`VID_43A8&PID_0E5E`, 240 × 320). Puede funcionar con otros
-modelos de la marca, pero probablemente requerirá adaptar el identificador USB,
-la resolución, el protocolo de transporte y el formato de cada frame.
+**GAME MAX Sigma 620** (`VID_43A8&PID_0E5E`, 240 × 320). Puede funcionar con
+otros modelos de GAME MAX, pero probablemente requerirá adaptar el identificador
+USB, la resolución, el protocolo de transporte y el formato de cada frame.
 
 ## Características
 
@@ -17,6 +17,20 @@ la resolución, el protocolo de transporte y el formato de cada frame.
 - Transporte USB WinUSB/libusb y compatibilidad serie para modelos compatibles.
 - Guardado automático de escenas y preferencias.
 - Instalador MSI/EXE para Windows x64.
+
+## Capturas
+
+### Video Studio
+
+![PixelSigma - Video Studio](docs/images/pixelSigma-video-studio.png)
+
+### Datos
+
+![PixelSigma - Datos](docs/images/pixelSigma-data.png)
+
+### Estilo
+
+![PixelSigma - Estilo](docs/images/pixelSigma-style.png)
 
 ## Requisitos
 
@@ -63,10 +77,10 @@ repositorio. Los archivos generados quedan en `Installer\Output`.
 
 ## Compatibilidad de hardware
 
-La configuración actual está orientada al dispositivo
+La configuración actual está orientada al dispositivo GAME MAX Sigma 620
 `VID_43A8&PID_0E5E` con resolución 240 × 320. El código también contiene rutas
 para algunos identificadores serie y USB adicionales, pero no garantiza
-compatibilidad con otros modelos.
+compatibilidad con otros modelos GAME MAX.
 
 Para adaptar PixelSigma a otro modelo, revisa:
 
